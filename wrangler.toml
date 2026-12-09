@@ -1,9 +1,14 @@
-name = "edt-panel"
-main = "hello.js/hello.js"
+name = "bpb-panel"
+main = "dist/worker.js"
 compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
 
 [observability]
 enabled = true
 
 [observability.logs]
 invocation_logs = true
+
+[[kv_namespaces]]
+binding = "kv"
+id = "284b3359709240668a88b6c5e6b4186e"
