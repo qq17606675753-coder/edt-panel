@@ -1,5 +1,5 @@
 name = "edt-panel"
-main = "dist/worker.js"
+main = "hello.js"
 compatibility_date = "2025-01-01"
 compatibility_flags = ["nodejs_compat"]
 
