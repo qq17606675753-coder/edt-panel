@@ -1,6 +1,7 @@
 name = "edt-panel"
 main = "dist/worker.js"
 compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
 
 [[kv_namespaces]]
 binding = "kv"
