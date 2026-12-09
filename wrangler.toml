@@ -1,0 +1,7 @@
+name = "edt-panel"
+main = "dist/worker.js"
+compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "kv"
+id = "284b3359709240668a88b6c5e6b4186e"
